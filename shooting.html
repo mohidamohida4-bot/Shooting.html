@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>NEO-CRISIS 2025: ANDROID STABLE</title>
     <style>
         /* 1. LOCK VIEWPORT: Prevents Android "Pull-to-Refresh" and Zoom */
         * { margin: 0; padding: 0; box-sizing: border-box; touch-action: none; -webkit-user-select: none; user-select: none; }
@@ -119,10 +118,6 @@
     </div>
 
 <script>
-/** 
- * 2025 ANDROID STABILITY ENGINE 
- * Uses PointerCapture to prevent touch-loss during intense movement
- */
 const canvas = document.getElementById('game');
 const ctx = canvas.getContext('2d', { alpha: false, desynchronized: true });
 const dpr = window.devicePixelRatio || 1;
